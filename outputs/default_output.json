@@ -1,0 +1,570 @@
+[
+  {
+    "candidate_id": "cand_82a592341b",
+    "full_name": "Priya Sharma",
+    "emails": [
+      "priya.sharma@example.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": "Bengaluru",
+      "region": null,
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Staff ML Engineer",
+    "years_experience": 5.1,
+    "skills": [
+      {
+        "name": "Machine Learning",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "pytorch",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Acme Robotics",
+        "title": "Senior ML Engineer",
+        "start": null,
+        "end": "present",
+        "summary": null
+      },
+      {
+        "company": "Acme Robotics",
+        "title": "ML Engineer",
+        "start": null,
+        "end": "present",
+        "summary": null
+      },
+      {
+        "company": "Acme Robotics",
+        "title": "ML Engineer",
+        "start": "2021-06",
+        "end": "present",
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority_scalar+normalize"
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "union+normalize_e164"
+      },
+      {
+        "field": "skills",
+        "source": "multiple",
+        "method": "union_by_canonical_name"
+      },
+      {
+        "field": "experience",
+        "source": "csv",
+        "method": "union+normalize_dates"
+      },
+      {
+        "field": "experience",
+        "source": "csv",
+        "method": "union+normalize_dates"
+      },
+      {
+        "field": "experience",
+        "source": "ats_json",
+        "method": "union+normalize_dates"
+      },
+      {
+        "field": "years_experience",
+        "source": "derived",
+        "method": "sum_experience_spans"
+      }
+    ],
+    "overall_confidence": 0.799
+  },
+  {
+    "candidate_id": "cand_dedb95ec4c",
+    "full_name": "Rohan Verma",
+    "emails": [
+      "rohan.verma@example.com"
+    ],
+    "phones": [
+      "+14155550199"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": null,
+        "title": "Backend Engineer",
+        "start": null,
+        "end": "present",
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "csv",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "csv",
+        "method": "union+normalize_e164"
+      },
+      {
+        "field": "experience",
+        "source": "csv",
+        "method": "union+normalize_dates"
+      }
+    ],
+    "overall_confidence": 0.863
+  },
+  {
+    "candidate_id": "cand_707804d2c7",
+    "full_name": null,
+    "emails": [
+      "missing.name@example.com"
+    ],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Ghost Co",
+        "title": "",
+        "start": null,
+        "end": "present",
+        "summary": null
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "emails",
+        "source": "csv",
+        "method": "union"
+      },
+      {
+        "field": "experience",
+        "source": "csv",
+        "method": "union+normalize_dates"
+      }
+    ],
+    "overall_confidence": 0.85
+  },
+  {
+    "candidate_id": "cand_5dd59571c6",
+    "full_name": "Arjun Nair",
+    "emails": [],
+    "phones": [
+      "+442079460958"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": "GB"
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Data Platform Lead",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "AWS",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Go",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.7,
+        "sources": [
+          "ats_json"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "ats_json",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "headline",
+        "source": "ats_json",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "location",
+        "source": "ats_json",
+        "method": "priority_scalar+normalize"
+      },
+      {
+        "field": "phones",
+        "source": "ats_json",
+        "method": "union+normalize_e164"
+      },
+      {
+        "field": "skills",
+        "source": "multiple",
+        "method": "union_by_canonical_name"
+      }
+    ],
+    "overall_confidence": 0.81
+  },
+  {
+    "candidate_id": "cand_411bd6efd6",
+    "full_name": "Moinak Dey",
+    "emails": [
+      "moinakdey21@gmail.com"
+    ],
+    "phones": [
+      "+919123811801"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Analytical Thinking",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Blockchain Architecture",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Communication",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Dart",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "DeepLearning",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Flutter",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Grafana",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "MongoDB",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Pandas",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Prometheus",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Teamwork",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "TensorFlow)",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "scikit-learn",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "emails",
+        "source": "resume",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "resume",
+        "method": "union+normalize_e164"
+      },
+      {
+        "field": "skills",
+        "source": "multiple",
+        "method": "union_by_canonical_name"
+      }
+    ],
+    "overall_confidence": 0.713
+  },
+  {
+    "candidate_id": "cand_2ddab4a64d",
+    "full_name": "Moinak Dey",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": null,
+      "github": "https://github.com/spaceexplorer06",
+      "portfolio": null,
+      "other": []
+    },
+    "headline": "Web3, Blockchain Developer (learning) Learning AI...",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.53,
+        "sources": [
+          "github_repos"
+        ]
+      },
+      {
+        "name": "Dart",
+        "confidence": 0.51,
+        "sources": [
+          "github_repos"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.46,
+        "sources": [
+          "github_repos"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.44,
+        "sources": [
+          "github_repos"
+        ]
+      },
+      {
+        "name": "JavaScript",
+        "confidence": 0.44,
+        "sources": [
+          "github_repos"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.42,
+        "sources": [
+          "github_repos"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "github",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "headline",
+        "source": "github",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "location",
+        "source": "github",
+        "method": "priority_scalar+normalize"
+      },
+      {
+        "field": "links.github",
+        "source": "github",
+        "method": "first_present"
+      },
+      {
+        "field": "skills",
+        "source": "multiple",
+        "method": "union_by_canonical_name"
+      }
+    ],
+    "overall_confidence": 0.573
+  }
+]

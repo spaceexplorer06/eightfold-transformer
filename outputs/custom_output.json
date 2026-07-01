@@ -1,0 +1,35 @@
+[
+  {
+    "full_name": "Priya Sharma",
+    "primary_email": "priya.sharma@example.com",
+    "phone": "+919876543210",
+    "skills": [
+      "Machine Learning",
+      "Python",
+      "SQL",
+      "pytorch"
+    ]
+  },
+  {
+    "full_name": "Rohan Verma",
+    "primary_email": "rohan.verma@example.com",
+    "phone": "+14155550199",
+    "skills": []
+  },
+  {
+    "full_name": null,
+    "primary_email": "missing.name@example.com",
+    "phone": null,
+    "skills": []
+  },
+  {
+    "full_name": "Arjun Nair",
+    "primary_email": null,
+    "phone": "+442079460958",
+    "skills": [
+      "AWS",
+      "Go",
+      "Kubernetes"
+    ]
+  }
+]

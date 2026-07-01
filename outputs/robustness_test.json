@@ -1,0 +1,171 @@
+[
+  {
+    "candidate_id": "cand_411bd6efd6",
+    "full_name": "Moinak Dey",
+    "emails": [
+      "moinakdey21@gmail.com"
+    ],
+    "phones": [
+      "+919123811801"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": null,
+      "github": null,
+      "portfolio": null,
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "Analytical Thinking",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Blockchain Architecture",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "C++",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Communication",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Dart",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "DeepLearning",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Flutter",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Grafana",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "MongoDB",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Pandas",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Prometheus",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "Teamwork",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "TensorFlow)",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      },
+      {
+        "name": "scikit-learn",
+        "confidence": 0.55,
+        "sources": [
+          "resume"
+        ]
+      }
+    ],
+    "experience": [],
+    "education": [],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "resume",
+        "method": "priority_scalar"
+      },
+      {
+        "field": "emails",
+        "source": "resume",
+        "method": "union"
+      },
+      {
+        "field": "phones",
+        "source": "resume",
+        "method": "union+normalize_e164"
+      },
+      {
+        "field": "skills",
+        "source": "multiple",
+        "method": "union_by_canonical_name"
+      }
+    ],
+    "overall_confidence": 0.713
+  }
+]

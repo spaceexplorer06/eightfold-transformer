@@ -1,0 +1,5 @@
+name,email,phone,current_company,title
+Priya Sharma,priya.sharma@example.com,9876543210,Acme Robotics,Senior ML Engineer
+Rohan Verma,rohan.verma@example.com,+1 415 555 0199,,Backend Engineer
+,missing.name@example.com,,Ghost Co,
+Priya Sharma,priya.sharma@example.com,,Acme Robotics,ML Engineer
